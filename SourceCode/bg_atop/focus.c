@@ -42,7 +42,7 @@ property_color (value, _("Color"), "#000000")
     ui_meta     ("role", "color-primary")
 
 property_double (opacity, _("Global Opacity"), 1.0)
-    description (_("Global opacity value of the above color fill or background image. Gimp's build in opacity slider will not work because it reveals the original image."))
+    description (_("Global opacity value of the above color fill or background image. Gimpꞌs build in opacity slider will not work because it reveals the original image."))
     value_range (0.0, 1.5)
     ui_range    (0.0, 1.5)
 
@@ -55,7 +55,7 @@ property_double (blur, _("Gaussian Blur "), 0.0)
    ui_meta     ("unit", "pixel-distance")
 
 property_int (medianradius, _("Median Radius "), 0)
-   description (_("Median Blur's radius option that corresponds to a prefixed alpha-percentile=0.0 "))
+   description (_("Median Blurꞌs radius option that corresponds to a prefixed alpha-percentile=0.0 "))
    value_range (-20, 20)
    ui_range    (-20, 20)
    ui_gamma    (3.0)
